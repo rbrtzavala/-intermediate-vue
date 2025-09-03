@@ -274,7 +274,7 @@ watch(
       <BaseTextarea
         id="notes"
         v-model="timeEntryForm.notes"
-        label="Notes?"
+        label="Notes"
         placeholder="Add any notes about this time entry..."
         :disabled="timeEntryStore.isLoading"
       />

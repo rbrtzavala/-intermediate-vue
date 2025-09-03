@@ -291,7 +291,7 @@ defineExpose({
       <!-- Description -->
       <BaseTextarea
         id="week-description"
-        label="Description?"
+        label="Description"
         v-model="weekForm.description"
         placeholder="Add goals, notes, or themes for this week..."
         :disabled="isLoading"
