@@ -11,6 +11,10 @@ defineProps({
     type: String,
     required: true,
   },
+  placeholder: {
+    type: String,
+    required: true,
+  },
   modelValue: {
     type: String,
   },
@@ -31,7 +35,7 @@ const lastName = defineModel<string>('lastName')
       :id="id"
       class="input input-bordered w-full"
       type="text"
-      placeholder="Enter task title..."
+      :placeholder="placeholder"
       v-bind="$attrs"
       v-model="firstName"
     />
@@ -39,7 +43,7 @@ const lastName = defineModel<string>('lastName')
       :id="id"
       class="input input-bordered w-full"
       type="text"
-      placeholder="Enter task title..."
+      :placeholder="placeholder"
       v-bind="$attrs"
       v-model="lastName"
     />
