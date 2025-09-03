@@ -16,7 +16,8 @@ defineProps({
   },
 })
 
-const textValue = defineModel<string>()
+const firstName = defineModel<string>('firstName')
+const lastName = defineModel<string>('lastName')
 </script>
 
 <template>
@@ -32,7 +33,15 @@ const textValue = defineModel<string>()
       type="text"
       placeholder="Enter task title..."
       v-bind="$attrs"
-      v-model="textValue"
+      v-model="firstName"
+    />
+    <input
+      :id="id"
+      class="input input-bordered w-full"
+      type="text"
+      placeholder="Enter task title..."
+      v-bind="$attrs"
+      v-model="lastName"
     />
   </div>
 </template>
