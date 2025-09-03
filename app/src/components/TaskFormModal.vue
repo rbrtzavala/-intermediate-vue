@@ -258,20 +258,6 @@ onMounted(async () => {
     <!-- Form -->
     <form @submit.prevent="saveTask" class="space-y-6">
       <!-- Title -->
-      <div class="form-control">
-        <label class="label" for="task-title">
-          <span class="label-text font-medium">Task Title *</span>
-        </label>
-        <input
-          id="task-title"
-          v-model="taskForm.title"
-          class="input input-bordered w-full"
-          type="text"
-          placeholder="Enter task title..."
-          :disabled="isLoading"
-          required
-        />
-      </div>
 
       <!-- Description -->
       <div class="form-control">
